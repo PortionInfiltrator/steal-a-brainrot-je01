@@ -1,4 +1,4 @@
-
+Experience steal a brainrot like never before with steal a brainrot stealth Scripts, the #1 Script. Includes auto-collect and infinite resources for
 
 
 
